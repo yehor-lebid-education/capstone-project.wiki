@@ -1,1 +1,2 @@
-Welcome to the capstone-project wiki!
+
+Prompt 1 (Draft): https://github.com/yehor-lebid-education/capstone-project/wiki/Prompt-1-%E2%80%90-Personalized-Qeustions
