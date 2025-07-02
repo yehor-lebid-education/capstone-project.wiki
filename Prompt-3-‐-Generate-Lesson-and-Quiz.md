@@ -1,3 +1,10 @@
+NOTE: This is the first iteration of prompt, it will be moved to repo for version control a bit later.
+
+PROMPT GOAL: Generate personalized questions that will help LLM to generate educational plan.
+
+MODEL: Open AI (GPT)
+
+PROMPT:
 ```
 CONTEXT:
 DOMAIN - Software Engineering
